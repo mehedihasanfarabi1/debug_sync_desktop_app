@@ -1,0 +1,97 @@
+2026-01-08 13:32:30,025 [INFO] app.db.postgrey_handler: All tables initialized successfully
+2026-01-08 13:33:03,471 [INFO] app.db.postgrey_handler: All tables initialized successfully
+2026-01-08 13:33:15,200 [INFO] app.sync.sync_manager: Auto-sync stopped
+2026-01-08 13:33:18,890 [INFO] app.db.postgrey_handler: All tables initialized successfully
+2026-01-08 13:34:18,631 [INFO] app.db.postgrey_handler: All tables initialized successfully
+2026-01-08 13:34:26,311 [INFO] app.sync.sync_manager: Auto-sync stopped
+2026-01-08 13:34:30,361 [INFO] app.db.postgrey_handler: All tables initialized successfully
+2026-01-08 13:34:43,677 [INFO] app.db.postgrey_handler: All tables initialized successfully
+2026-01-08 13:35:00,777 [INFO] app.db.postgrey_handler: All tables initialized successfully
+2026-01-08 13:39:23,171 [INFO] app.db.postgrey_handler: All tables initialized successfully
+2026-01-08 13:39:31,124 [INFO] app.db.postgrey_handler: All tables initialized successfully
+2026-01-08 13:59:25,968 [INFO] app.sync.sync_manager: Auto-sync stopped
+2026-01-08 13:59:31,246 [INFO] app.db.postgrey_handler: All tables initialized successfully
+2026-01-08 13:59:44,461 [INFO] app.db.postgrey_handler: All tables initialized successfully
+2026-01-08 13:59:44,461 [INFO] app.auth.login_manager: Database initialized successfully
+2026-01-08 13:59:44,482 [WARNING] app.auth.login_manager: Local login failed for legendit@gmail.com
+2026-01-08 14:00:15,930 [INFO] app.db.postgrey_handler: All tables initialized successfully
+2026-01-08 14:00:15,931 [INFO] app.auth.login_manager: Database initialized successfully
+2026-01-08 14:00:16,708 [INFO] app.auth.login_manager: Local login successful for legenditsolution@gmail.com
+2026-01-08 14:00:16,821 [INFO] app.gui.login_window: Attempting to sync with server...
+2026-01-08 14:00:16,842 [INFO] app.sync.sync_manager: Server status check: 200
+2026-01-08 14:00:16,842 [INFO] app.gui.login_window: Server is reachable, attempting API login...
+2026-01-08 14:00:16,843 [INFO] app.sync.sync_manager: Attempting API login for legenditsolution@gmail.com
+2026-01-08 14:00:17,827 [INFO] app.sync.sync_manager: API Login Response: 200
+2026-01-08 14:00:17,828 [INFO] app.sync.sync_manager: API login successful, token received
+2026-01-08 14:00:17,828 [INFO] app.gui.login_window: API login successful, starting sync...
+2026-01-08 14:00:17,828 [INFO] app.sync.sync_manager: ==================================================
+2026-01-08 14:00:17,828 [INFO] app.sync.sync_manager: STARTING FULL SYNC FROM SERVER
+2026-01-08 14:00:17,829 [INFO] app.sync.sync_manager: ==================================================
+2026-01-08 14:00:17,829 [INFO] app.sync.sync_manager: Starting roles sync...
+2026-01-08 14:00:17,829 [INFO] app.sync.sync_manager: Pulling data from roles...
+2026-01-08 14:00:18,015 [INFO] app.sync.sync_manager: Response from roles: 200
+2026-01-08 14:00:18,016 [INFO] app.sync.sync_manager: Received 1 records from roles
+2026-01-08 14:00:18,016 [INFO] app.sync.sync_manager: Found 1 roles to sync
+2026-01-08 14:00:18,044 [INFO] app.sync.sync_manager: Roles sync completed: 1/1 saved
+2026-01-08 14:00:18,057 [INFO] app.sync.sync_manager: Starting users sync...
+2026-01-08 14:00:18,059 [INFO] app.sync.sync_manager: Pulling data from users...
+2026-01-08 14:00:18,178 [INFO] app.sync.sync_manager: Response from users: 200
+2026-01-08 14:00:18,179 [INFO] app.sync.sync_manager: Received 1 records from users
+2026-01-08 14:00:18,179 [INFO] app.sync.sync_manager: Found 1 users to sync
+2026-01-08 14:00:18,206 [INFO] app.sync.sync_manager: Users sync completed: 1/1 saved
+2026-01-08 14:00:18,206 [INFO] app.sync.sync_manager: Starting user settings sync...
+2026-01-08 14:00:18,207 [INFO] app.sync.sync_manager: Pulling data from user-settings...
+2026-01-08 14:00:18,398 [INFO] app.sync.sync_manager: Response from user-settings: 200
+2026-01-08 14:00:18,399 [INFO] app.sync.sync_manager: Received 2 records from user-settings
+2026-01-08 14:00:18,399 [INFO] app.sync.sync_manager: Found 2 user settings to sync
+2026-01-08 14:00:18,432 [ERROR] app.db.postgrey_handler: Error saving settings: insert or update on table "user_setting" violates foreign key constraint "user_setting_user_id_fkey"
+DETAIL:  Key (user_id)=(2) is not present in table "user".
+
+2026-01-08 14:00:18,434 [INFO] app.sync.sync_manager: User settings sync completed: 1/2 saved
+2026-01-08 14:00:18,434 [INFO] app.sync.sync_manager: Starting user permissions sync...
+2026-01-08 14:00:18,434 [INFO] app.sync.sync_manager: Pulling data from users/permissions...
+2026-01-08 14:00:18,642 [INFO] app.sync.sync_manager: Response from users/permissions: 200
+2026-01-08 14:00:18,642 [INFO] app.sync.sync_manager: Received 12 records from users/permissions
+2026-01-08 14:00:18,643 [INFO] app.sync.sync_manager: Found 12 user permissions to sync
+2026-01-08 14:00:18,684 [INFO] app.sync.sync_manager: User permissions sync completed: 12/12 saved
+2026-01-08 14:00:18,737 [INFO] app.sync.sync_manager: ==================================================
+2026-01-08 14:00:18,738 [INFO] app.sync.sync_manager: SYNC SUMMARY
+2026-01-08 14:00:18,738 [INFO] app.sync.sync_manager: ==================================================
+2026-01-08 14:00:18,746 [INFO] app.sync.sync_manager: ==================================================
+2026-01-08 14:00:18,747 [INFO] app.sync.sync_manager: Auto-sync started with 300s interval
+2026-01-08 14:00:18,747 [INFO] app.gui.login_window: Sync completed successfully
+2026-01-08 14:00:18,747 [INFO] app.sync.sync_manager: ==================================================
+2026-01-08 14:00:18,748 [INFO] app.sync.sync_manager: STARTING FULL SYNC FROM SERVER
+2026-01-08 14:00:18,748 [INFO] app.sync.sync_manager: ==================================================
+2026-01-08 14:00:18,748 [INFO] app.sync.sync_manager: Starting roles sync...
+2026-01-08 14:00:18,748 [INFO] app.sync.sync_manager: Pulling data from roles...
+2026-01-08 14:00:18,847 [INFO] app.sync.sync_manager: Response from roles: 200
+2026-01-08 14:00:18,848 [INFO] app.sync.sync_manager: Received 1 records from roles
+2026-01-08 14:00:18,848 [INFO] app.sync.sync_manager: Found 1 roles to sync
+2026-01-08 14:00:18,874 [INFO] app.sync.sync_manager: Roles sync completed: 1/1 saved
+2026-01-08 14:00:18,875 [INFO] app.sync.sync_manager: Starting users sync...
+2026-01-08 14:00:18,875 [INFO] app.sync.sync_manager: Pulling data from users...
+2026-01-08 14:00:18,959 [INFO] app.sync.sync_manager: Response from users: 200
+2026-01-08 14:00:18,959 [INFO] app.sync.sync_manager: Received 1 records from users
+2026-01-08 14:00:18,960 [INFO] app.sync.sync_manager: Found 1 users to sync
+2026-01-08 14:00:18,961 [INFO] app.sync.sync_manager: Users sync completed: 1/1 saved
+2026-01-08 14:00:18,961 [INFO] app.sync.sync_manager: Starting user settings sync...
+2026-01-08 14:00:18,961 [INFO] app.sync.sync_manager: Pulling data from user-settings...
+2026-01-08 14:00:19,039 [INFO] app.sync.sync_manager: Response from user-settings: 200
+2026-01-08 14:00:19,039 [INFO] app.sync.sync_manager: Received 2 records from user-settings
+2026-01-08 14:00:19,039 [INFO] app.sync.sync_manager: Found 2 user settings to sync
+2026-01-08 14:00:19,041 [ERROR] app.db.postgrey_handler: Error saving settings: insert or update on table "user_setting" violates foreign key constraint "user_setting_user_id_fkey"
+DETAIL:  Key (user_id)=(2) is not present in table "user".
+
+2026-01-08 14:00:19,042 [INFO] app.sync.sync_manager: User settings sync completed: 1/2 saved
+2026-01-08 14:00:19,043 [INFO] app.sync.sync_manager: Starting user permissions sync...
+2026-01-08 14:00:19,043 [INFO] app.sync.sync_manager: Pulling data from users/permissions...
+2026-01-08 14:00:19,220 [INFO] app.sync.sync_manager: Response from users/permissions: 200
+2026-01-08 14:00:19,221 [INFO] app.sync.sync_manager: Received 12 records from users/permissions
+2026-01-08 14:00:19,221 [INFO] app.sync.sync_manager: Found 12 user permissions to sync
+2026-01-08 14:00:19,260 [INFO] app.sync.sync_manager: User permissions sync completed: 12/12 saved
+2026-01-08 14:00:19,266 [INFO] app.sync.sync_manager: ==================================================
+2026-01-08 14:00:19,266 [INFO] app.sync.sync_manager: SYNC SUMMARY
+2026-01-08 14:00:19,266 [INFO] app.sync.sync_manager: ==================================================
+2026-01-08 14:00:19,298 [INFO] app.sync.sync_manager: ==================================================
+2026-01-08 14:03:26,399 [INFO] app.sync.sync_manager: Auto-sync stopped
